@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html{
+height: 100vh;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Inter';
+    font-size: 0.875rem;
+    background-color: hwb(0 8% 92%);
+    color: white;
+}
+
+
+
+.main-card{
+    display: flex;
+    margin-block: 1rem;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: hsl(0, 0%, 12%);
+    width: 25rem;
+    border-radius: 15px;
+    text-align: center;
+    padding: 40px;
+}
+
+
+.avatar{
+    max-width: 90px; 
+    border-radius: 50%;
+    margin: 10px;
+}
+
+h1{
+    padding-top: 20px;
+    padding-bottom: 10px;
+    font-weight: 600;
+}
+
+.city{
+    color:hsl(75, 94%, 57%);
+    font-weight: 600;
+}
+
+.desc{
+    padding: 10px;
+    font-weight: 400;
+    padding-block: 7%;
+}
+
+.links{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    gap: 15px;
+}
+
+a{
+    background-color: hsl(0, 0%, 20%);
+    border-radius: 0.6rem;
+    font-weight: 600;
+    padding: 15px;
+    width: 100%; 
+    text-decoration: none;
+    transition: 0.5s;
+}
+
+a:hover{
+    background-color: hsl(75, 94%, 57%);
+    color: black;
+    transform: scale(1.05);
+}
+
